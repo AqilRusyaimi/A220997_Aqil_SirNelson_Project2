@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "843243114345",
+    "project_id": "a220997-aqil-nelson-project2",
+    "storage_bucket": "a220997-aqil-nelson-project2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:843243114345:android:5c48f4dd924757a73eb7f8",
+        "android_client_info": {
+          "package_name": "com.example.a220997_aqil_sirnelson_project2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCq4fVxEemQrRGU27ulik4crG8oHS-5OYI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
